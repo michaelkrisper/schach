@@ -1,6 +1,6 @@
 # Server
 
-The app runs on the own server at https://schach.krisperapps.de/: Caddy in
+The app runs on the own server: Caddy in
 front, a small Node service behind it. There is no database; nothing is stored.
 
 | What | Where |
