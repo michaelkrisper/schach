@@ -6,9 +6,6 @@ Photograph a chess board, get the position recognised, and see the best moves.
 [![Version](https://img.shields.io/github/v/tag/michaelkrisper/schach?sort=semver&label=version)](https://github.com/michaelkrisper/schach/releases)
 [![Node 26](https://img.shields.io/badge/node-26-339933)](.nvmrc)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-schach.krisperapps.de-2ea44f)](https://schach.krisperapps.de)
-
-**Live: https://schach.krisperapps.de**
 
 A progressive web app for Android and iPhone with a small Node backend. The
 user interface is in German.
@@ -76,7 +73,7 @@ npm run lint:fix                  # apply Biome fixes
 node scripts/browser-check.mjs    # smoke test against the dev server (needs google-chrome)
 ```
 
-`node scripts/browser-check.mjs https://schach.krisperapps.de` runs the smoke
+`node scripts/browser-check.mjs <url>` runs the smoke
 test against the deployed site; `VIEWPORT=375x667` simulates a small phone.
 
 The service worker's cache names carry a content hash of their files, stamped
