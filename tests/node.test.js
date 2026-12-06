@@ -90,7 +90,7 @@ test('the start page is answered here, since the proxy passes directories on', a
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('content-type'), 'text/html; charset=utf-8');
   assert.equal(res.headers.get('cache-control'), 'no-cache');
-  assert.match(await res.text(), /<title>Schachfoto<\/title>/);
+  assert.match(await res.text(), /<title>Schach<\/title>/);
   const head = await realFetch(`${base}/`, { method: 'HEAD' });
   assert.equal(head.status, 200);
   assert.equal(await head.text(), '');

@@ -1,5 +1,5 @@
 {
-  "name": "schachfoto",
+  "name": "schach",
   "version": "1.0.0",
   "private": true,
   "description": "Photograph a chess board, recognise the position and see the best moves. PWA with a small Node backend.",
