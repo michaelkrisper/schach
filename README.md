@@ -1,4 +1,4 @@
-# Schachfoto
+# Schach
 
 Photograph a chess board, get the position recognised, and see the best moves.
 

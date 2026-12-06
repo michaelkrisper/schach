@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Schachfoto: installable web app that recognises a chess position from a photo and
+Schach: installable web app that recognises a chess position from a photo and
 shows the best moves. Static PWA in `public/` (vanilla ES modules, no build step) plus
 one function, `functions/api/recognize.js`, which asks Google Gemini (free tier) for
 the position; `server/node.js` runs it on plain Node. Stockfish 19 runs in the browser.
